@@ -15,7 +15,7 @@ pipeline {
         timeout(time: 60, unit: 'MINUTES')
         timestamps()
         disableConcurrentBuilds()
-        buildDiscarder(logRotator(numToKeepStr: '10', artifactNumToKeepStr: '10'))
+        buildDiscarder(logRotator(numToKeepStr: '7', artifactNumToKeepStr: '7'))
         skipStagesAfterUnstable()
     }
     parameters {
